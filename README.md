@@ -2,9 +2,9 @@
 
 Read Claude's responses at 300–1000+ words per minute. A companion pane flashes each finished response **one word at a time** (RSVP — Rapid Serial Visual Presentation), with the optimal-recognition-point letter highlighted in red and pinned to a fixed pivot so your eyes never move. A **green marker `▶`** appears at the start of every finished response; press `p` to speed-read from it, `o` to pause (the marker lands wherever you stopped), `p` again to resume or go faster.
 
-![The speedread companion pane: a response arrives, p plays it word by word, o pauses at the green marker, p resumes and speeds up to 350 wpm](docs/demo.gif)
+![The speedread pane flashing one word at a time in a fixed spot, starting at 200 wpm and speeding up bit by bit to 500 wpm: “Don't blink. You're reading this without moving your eyes. …”](docs/demo.gif)
 
-*Recorded at real speed: a response lands, `p` plays it, `o` pauses, `p` resumes and speeds up.*
+*Recorded at real speed: it starts at 200 wpm, and each press of `p` adds 25 until it reaches 500.*
 
 Zero dependencies — needs only [Node.js](https://nodejs.org).
 
